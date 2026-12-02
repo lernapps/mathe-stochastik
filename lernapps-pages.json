@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "mathematik/stochastik",
+  "recapSkip": true,
   "pages": [
     {
       "path": "experimente/start/",
